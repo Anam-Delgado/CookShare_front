@@ -1,0 +1,397 @@
+@font-face {
+    font-family: "Segoe UI Thisi";
+    src: url("../fonts/segoeuithisi.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+  font-family: "Segoe UI Thisi Bold";
+  src: url("../fonts/segoeuithisz.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal;
+}
+body {
+  background-color: #fbf5ec;
+  height: 100% !important;
+  margin: 0;
+  padding: 0;
+}
+#root {
+  min-height: 100vh;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  font-family: "Segoe UI Thisi", sans-serif;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+}
+                           /*  H E A D E R  -  M E N Ú  */
+header{
+    background-color: #01712c;
+    height: 50px;
+    padding: 7px;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-between;
+    border-bottom: solid 5px #E37A00; 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+div.buscador{
+    width: 60%;
+    position: relative;   
+    display: flex;
+    justify-content: center;
+}
+div.buscador input{
+  width: 70%;
+  padding: 10px 80px 10px 10px; 
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background-color: #fbf5ec; 
+  font-family: "Segoe UI Thisi", sans-serif;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  position: relative;
+}
+div.items-menu-der{
+    width: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+img.logo{
+    height: 100%;
+}
+img.icono-buscar{
+width: 20px;
+position: absolute;
+right: 16%; 
+top: 55%;
+transform: translateY(-50%);
+filter: invert(54%) sepia(94%) saturate(748%) hue-rotate(359deg) brightness(101%) contrast(100%); /*para cambia el color del icono a naranja*/
+pointer-events: none;
+}
+img.avatar{
+ width: 35px;
+ height: 35px;
+ object-fit: cover;
+ border-radius: 50%;
+ border: solid 1px #015522;
+}
+img.avatar:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+img.item-menu-campana{
+    width: 25px;
+    filter: invert(54%) sepia(150%) saturate(950%) hue-rotate(359deg) brightness(90%) contrast(101%);    
+}
+img.item-menu-campana:hover {
+  cursor: pointer; 
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+                          
+                            /*  P O S T S  */
+main {
+  background-color: #fbf5ec;
+  color: black;
+  width: 100%;
+  max-width: 950px;
+  margin: 2rem auto;
+  background: transparent;
+}
+div.post {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 950px;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border-radius: 8px;
+  border: solid 2px #01712c;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+}
+div.cabecera-post{
+  width: 100%;
+  display: flex;
+  align-items:center;
+}
+div.valoracion-receta {
+  display: flex;
+  align-items: center;
+  padding-bottom: 0.5rem;
+}
+div.interacciones{
+  padding-bottom: 5px;
+  border-bottom: double 4px #feb474 ;
+}
+
+
+div.ver-mas-post{
+  display: flex;
+  justify-content:space-between
+}
+div.escribir-comentario{
+    width: 100%;
+    padding-top: 1rem;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+}
+div.escribir-comentario input{
+  width: 77%;
+  padding: 8px 80px 8px 10px; 
+  border-radius: 5px;
+  border: solid 1px #feb474;
+  outline: none;
+  background-color: #fbf5ec; 
+  font-family: "Segoe UI Thisi", sans-serif;
+  font-size: 1rem;
+  color: black;
+}
+div.escribir-comentario span{
+  background-color: #015522;
+  color: #ffffff;
+  padding: 0px 8px;
+  border-radius: 10%;
+  margin-left: 5px;;
+}
+img.imagen-post {
+  width: 100%;
+  max-width: 950px;
+  height:0 auto;
+  border-radius: 8px;
+}
+img.interaccion-receta{
+  width: 30px;
+  height: 30px;
+  margin-right: 1rem;
+  cursor: pointer; 
+}
+img.interaccion-receta:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+
+
+
+span.boton-mas-info{
+  background-color:#ffffff;
+  color: black;
+  border: none;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-top: 1rem;
+  font-family: "Segoe UI Thisi Bold";
+  font-weight: bold;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+span.boton-mas-info:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+span.nombre-usuario {
+  font-family: "Segoe UI Thisi Bold";
+  margin-left: 0.5rem;
+  border-bottom: double 4px #fdbb80 ;
+}
+span.titulo-receta{
+  font-family: "Segoe UI Thisi Bold";
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+                          /*  C O M E N T A R I O S  */
+div.comentarios-receta{
+  width: 100%;
+  background-color: rgb(255, 255, 255); 
+}
+div.comentario{
+  display: flex;
+  flex-direction: column;
+  margin: 3px;
+}
+span.info-comentario{
+  font-family:"Segoe UI Thisi Bold";
+}
+
+                            /*  F O O T E R  */
+footer{
+  background-color: #01712c;
+  border-top: solid 5px #E37A00;
+  color: #ffffff;
+  font-size: 15px;
+  width: 100%;
+  height:48px;
+  display: flex;
+  flex-direction:row;
+  justify-content: space-evenly;
+  position: sticky; 
+  bottom: 0;
+  z-index: 1000; 
+}
+footer div{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 3px;
+}
+span.titulos-footer{
+  font-family: "Segoe UI Thisi Bold";
+}
+                       /*   L O G I N    */
+div.login{
+  flex: 1;
+  background-color: #015522;
+  width: 100% ;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+div.contenido-login{
+ width: 300px;
+ height: 420px;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content:center;
+ background-color: #fbf5ec;
+ border: 2px #E37A00 solid;
+ border-radius: 6px;
+}
+div.contenido-login input{
+  background-color: #fbf5ec;
+  border: 1px #fdbb80 solid;
+  color: rgb(0, 0, 0);
+  border-radius: 3px;
+  width: 70%;
+  padding: 4px;
+  margin: 10px;
+}
+div.contenido-login ::placeholder{
+  font-family: "Segoe UI Thisi";
+  opacity: 80%;
+  margin-bottom: 20px;
+}
+div.boton-login{
+  background-color: #E37A00;
+  border: 1px solid#ba6300; 
+  font-family: "Segoe UI Thisi Bold";
+  font-size: 20px;
+  color: #ffffff;
+  border-radius: 3px;
+  padding: 0px 15px;
+  margin: 25px;  
+}
+div.boton-login :hover{
+  cursor: pointer;
+}
+img.icono-perfil{
+  height: 60px;
+  margin-bottom: 30px;
+  filter: invert(54%) sepia(150%) saturate(950%) hue-rotate(359deg) brightness(90%) contrast(101%);
+}
+img.logo-login{
+  height: 30px;
+  border-radius: 2px;
+}
+h1{
+  font-family: "Segoe UI Thisi Bold";
+  color: #E37A00;
+  padding-bottom: 0px;
+}
+
+                     /*   R E C E T A  */
+div.receta{
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+div.detalle-receta{
+  padding: 1rem;
+}
+
+div.info-perfil{
+  background-color: #ffffff;
+  color: black;
+  width: 95%;
+  max-width: 1000px;
+  margin-bottom: 2.5rem;
+  border-radius: 8px;
+  border: solid 2px #01712c;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 3rem;
+}
+div.ver-mas-perfil{
+  width: 95%;
+  max-width: 1000px;
+  display: flex;
+  flex-direction: row;
+  justify-content:space-around;
+ ;
+}
+div.foto-nombre-perfil{
+  display: flex;
+  flex-direction: row;
+  justify-content:space-between;
+}
+div.nombre-perfil{
+  font-family: "Segoe UI Thisi Bold";
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+}
+img.foto-perfil{
+  width: 25%;
+  object-fit:cover;
+  border-radius: 50%;
+  border: solid 1px #015522;
+    margin: 1rem;
+}
+img.ajustes{
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+span.nombre-completo{
+  font-size: 2.5rem;
+  padding: 0 5px;
+  color:#E37A00
+}
+span.descripcion-perfil{
+  margin: 1.5rem;
+}
+div.ver-mas-perfil span{
+ font-family: "Segoe UI Thisi Bold";
+ font-size: 20px;
+ margin-bottom: 5rem;
+}
+div.ver-mas-perfil span:hover, img.ajustes{
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
